@@ -8,3 +8,14 @@ For example
 `scrollEvents.registerEvents('scrollStopped', function(){`
             `console.log("Hey there, scrolling has stopped");`
         `});`
+
+Events that are being can be used in the example above are:
+1. scroll
+2. scrollToTop
+3. scrollToBottom
+4. scrollStarted
+5. scrollStopped
+6. scrollToTopStarted
+7. scrollToBottomStarted
+
+Events scrollToTopStopped and scrollToBottomStopped are not provided as they are no different from `scrollStopped`
