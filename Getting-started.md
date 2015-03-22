@@ -4,7 +4,7 @@ You just need to include the js file named scrollEvents.js and you can start add
 
 
 For example 
-
+`scrollEvents.init();`
 `scrollEvents.registerEvents('scrollStopped', function(){`
             `console.log("Hey there, scrolling has stopped");`
         `});`
